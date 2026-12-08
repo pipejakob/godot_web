@@ -95,8 +95,8 @@ Or, you can download the source code of a specific
 `make` there:
 
 ```shell
-$ tar xf godot_web-0.2.3.tar.gz
-$ cd godot_web-0.2.3
+$ tar xf godot_web-0.2.4.tar.gz
+$ cd godot_web-0.2.4
 $ make
 ```
 
